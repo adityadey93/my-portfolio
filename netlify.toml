@@ -1,0 +1,3 @@
+[build]
+  command = "mkdir -p dist && cp 'Aditya Dey – SQA & Forward Deployed Engineer.html' dist/index.html"
+  publish = "dist"
